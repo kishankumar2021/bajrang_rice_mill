@@ -741,7 +741,7 @@ function AdminPage({ adminLoggedIn, setAdminLoggedIn, products, setProducts, rev
   const pendingEnq = enquiries.filter(e=>e.status==="pending").length;
   const totalRevenue = orders.reduce((s,o)=>s+o.total,0);
 
-  const tabs = ["dashboard","orders","products","reviews","wholesale","settings","calculator"];
+  const tabs = ["dashboard","orders","products","reviews","wholesale","calculator","settings"];
 
   return (
     <div style={{maxWidth:1200,margin:"0 auto",padding:"32px 20px"}}>
@@ -895,11 +895,11 @@ function AdminPage({ adminLoggedIn, setAdminLoggedIn, products, setProducts, rev
         </div>
       )}
 
-     {/* Calculator */}
-{tab === "calculator" && <MillYieldCalculator />}
+      {/* Calculator */}
+      {tab === "calculator" && <MillYieldCalculator />}
 
-{/* Settings */}
-{tab === "settings" && (
+      {/* Settings */}
+      {tab === "settings" && (
         <div style={{background:"#fff",borderRadius:14,padding:28,boxShadow:"0 2px 16px rgba(0,0,0,0.08)",maxWidth:500}}>
           <h2 style={{color:"#1a3c2e",marginBottom:20}}>Settings</h2>
           {[
